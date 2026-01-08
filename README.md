@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# TODO Next.js App
 
-## Getting Started
+This is a modern TODO application built with Next.js to demonstrate core CRUD functionality and real-world frontend development patterns. The project was created to practice building scalable web applications using Next.js along with popular libraries such as TanStack Query, Zustand, Zod, and Shadcn UI.
 
-First, run the development server:
+The application allows users to create, read, update, and delete TODO items while maintaining a clean and responsive user interface. State management is handled using Zustand for client-side state, while TanStack Query is used for efficient data fetching, caching, and synchronization with the backend. Form validation is implemented using Zod to ensure type safety and reliable user input handling.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The backend integration is designed using MongoDB with Mongoose, providing a structured and scalable way to manage persistent data. The project follows an organized folder structure and applies best practices commonly used in professional Next.js applications.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Features
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- Create, read, update, and delete TODO items
+- Responsive UI built with Shadcn UI components
+- Efficient server-state management using TanStack Query
+- Global client-state management with Zustand
+- Schema-based form validation with Zod
+- MongoDB database integration with Mongoose
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Technologies Used
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Next.js
+- TanStack Query
+- Zustand
+- Zod
+- Shadcn UI
+- MongoDB
+- Mongoose
